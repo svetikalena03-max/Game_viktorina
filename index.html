@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кто ты из мира бизнеса?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-pattern" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <section id="start-screen" class="card screen is-visible">
+      <p class="eyebrow">Мини-квиз</p>
+      <h1 class="title">Кто ты из мира бизнеса?</h1>
+      <p class="lead">8 вопросов о лидерстве, идеях, деньгах и стратегии — и ты узнаешь, какая роль тебе ближе всего.</p>
+      <button type="button" class="btn btn-primary" id="btn-start">Начать</button>
+    </section>
+
+    <section id="quiz-screen" class="card screen" hidden>
+      <p class="progress" id="progress-text">Вопрос 1 из 8</p>
+      <h2 class="question" id="question-text"></h2>
+      <ul class="answers" id="answers-list" role="list"></ul>
+    </section>
+
+    <section id="result-screen" class="card screen" hidden>
+      <p class="eyebrow">Твой профиль</p>
+      <h2 class="result-title" id="result-role"></h2>
+      <p class="result-desc" id="result-description"></p>
+      <button type="button" class="btn btn-primary" id="btn-restart">Пройти заново</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
